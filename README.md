@@ -15,16 +15,16 @@
 <table>
   <tr>
     <td align="center" width="55%">
-      <a href="https://github.com/pmj9384/PitchSimulator"><img src="./assets/pitchsimulator.gif" width="100%" alt="PitchSimulator"></a>
+      <a href="https://github.com/pmj9384/PitchSimulator-showcase"><img src="./assets/pitchsimulator.gif" width="100%" alt="PitchSimulator"></a>
     </td>
     <td width="45%" valign="top">
       <b>PitchSimulator</b> · 11대11 축구 시뮬레이터 (2026.09 ~, 개인 · Android 출시 준비 중)<br/><br/>
       킥오프 전에 선수 11명의 능력치·전술 지시·배치를 세팅하고, 개입 없이 관전해서 이기는 게임입니다.<br/><br/>
       · 22명이 같은 행동 트리를 쓰고 역할은 지시 수치만 다릅니다<br/>
       · 경기는 고정 스텝의 순수 C#으로 돌아 같은 시드면 어느 기기에서도 결과가 같습니다<br/>
-      · 자동 대전 300판을 10초에 돌려 규칙 하나를 바꿀 때마다 골 수·무승부율을 수치로 봅니다<br/>
-      · EditMode 테스트 329개, 4부 리그·승강전·스카우트<br/><br/>
-      <sub><a href="https://github.com/pmj9384/PitchSimulator">코드</a> · <a href="https://pmj9384.tistory.com">개발일지</a></sub>
+      · 규칙을 바꿀 때마다 90분 경기 수백 판을 돌려 실제 축구 통계와 비교합니다<br/>
+      · 1~4부 승강제 리그, 승부차기, 하이라이트 보기<br/><br/>
+      <sub><a href="https://github.com/pmj9384/PitchSimulator-showcase">코드</a> · <a href="https://pmj9384.tistory.com">개발일지</a></sub>
     </td>
   </tr>
 </table>
